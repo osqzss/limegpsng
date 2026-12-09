@@ -13,15 +13,14 @@ signal on the host in real time and streams it to the LimeSDR TX at
 Transmitting at the GPS L1 frequency is illegal in most countries and
 can disturb GNSS receivers around you. Connect the LimeSDR TX to the
 receiver by cable, through an attenuator, and never radiate the signal
-over the air. The tested setup uses 50 dB of attenuation (see "Tested
-setup" below).
+over the air. The tested setup uses 50 dB of attenuation.
 
 ## Requirements
 
 - Linux. Tested on Ubuntu 24.04 with GCC 13 and CMake 3.28.
 - CMake 3.16 or later, a C11/C++17 compiler.
 - LimeSuiteNG v25.1.0 (commit cbcc0fd), built with libusb support.
-- A LimeSDR. The LimeSDR Mini V2 is tested and has a measured default TX
+- A LimeSDR. The LimeSDR Mini V2 is ed and has a measured default TX
   path. Other LimeSuiteNG boards need `--path`.
 
 limegpsng also builds against LimeSuiteNG `main` (tested at f04cff7, build
